@@ -1,0 +1,28 @@
+{
+    "rust-analyzer.rustfmt.overrideCommand": ["leptosfmt", "--stdin", "--rustfmt"],
+    "tailwindCSS.experimental.classRegex": [
+        [
+            "class:?\\s*=\\s*\"([^\"]*)\"",
+            "\"([^\"]*)\"",
+            [
+                "class\\s*=\\s*\"([^\"]*)\"",
+                "\"([^\"]*)\""
+            ],
+            [
+                "class:[^=]*=\\s*\"([^\"]*)\"",
+                "\"([^\"]*)\""
+            ],
+            [
+                "class\\s*=\\s*\\(([^)]*)\\)",
+                "([A-Za-z0-9_\\-:]+)"
+            ]
+        ],
+        [
+            "(?:format|concat|add|add_[1-7]|remove|remove_[1-7]|replace|toggle|toggle_with_force|contains|set_attribute)!?\\(([^)]*)\\)",
+            "(?:\")([^\"]*)(?:\")"
+        ],
+        "(?:attr:class=\")([^\"]*)(?:\")",
+        "(?:class:)([^=\\s]*)(?:=)",
+        "(?:\\w_class\\s=\\s\")([^\"]*)"
+    ]
+}
