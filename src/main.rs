@@ -1,7 +1,4 @@
-use leptos::ev::keydown;
 use leptos::prelude::*;
-use leptos_use::use_event_listener;
-use web_sys::KeyboardEvent;
 
 fn main() {
     leptos::mount::mount_to_body(App);
@@ -9,7 +6,7 @@ fn main() {
 
 #[component]
 fn App() -> impl IntoView {
-    let (read, write) = signal(0);
+    let (num, set_num) = signal(0);
     view! {
         <div class="container">
             <div class="box">
@@ -26,7 +23,14 @@ fn App() -> impl IntoView {
             </div>
         </div>
         <div id="actinger">
-            <button id="interact">"DDDDD"</button>
+            <button
+                id="interact"
+                on:click=move |_| {
+                    set_num.set(num.get() + 1);
+                }
+            >
+                "Interact With Me!"
+            </button>
         </div>
     }
 }
