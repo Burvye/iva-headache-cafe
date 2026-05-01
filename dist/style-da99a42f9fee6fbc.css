@@ -1,0 +1,47 @@
+* {
+    font-family: "Helvetica";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #182433;
+}
+
+#actinger {
+    display: flexbox;
+}
+
+#interact {
+    display: flex;
+    background-color: #ff153f;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+#text {
+    color: #00fff7;
+}
+
+#title {
+    font-size: 72px;
+    font-weight: 900;
+    text-align: center;
+    color: #ff153f;
+}
+
+.bold {
+    font-weight: 900;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    flex-wrap: 1;
+    margin-left: 10%;
+}

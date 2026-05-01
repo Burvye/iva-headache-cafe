@@ -946,7 +946,6 @@ version = "0.1.0"
 dependencies = [
  "leptos",
  "leptos-use",
- "web-sys",
 ]
 
 [[package]]
